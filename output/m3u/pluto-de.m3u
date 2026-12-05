@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTVLCOPT:network-caching=1000
 
-#EXTINF:-1 tvg-id="6be01b21-c62f-420c-8c5d-3e678b0adf25" tvg-name="21 Jump Street" group-title="Pluto TV",21 Jump Street
+#EXTINF:-1 tvg-id="cc178edf-da0c-4885-8992-9469aec212b9" tvg-name="21 Jump Street" group-title="Pluto TV",21 Jump Street
 https://jmp2.uk/plu-686cffbf3ffa5e0c91cdcfb3.m3u8
 
 #EXTINF:-1 tvg-id="90210.de@DACH" tvg-name="90210" group-title="Pluto TV",90210
@@ -19,16 +19,16 @@ https://jmp2.uk/plu-655ca57e4261ca00080b3a04.m3u8
 #EXTINF:-1 tvg-id="AuctionHunters.de@DACH" tvg-name="Auction Hunters" group-title="Pluto TV",Auction Hunters
 https://jmp2.uk/plu-5ede45d077746000072be0fe.m3u8
 
-#EXTINF:-1 tvg-id="dd36a272-72ba-497d-b618-4ab152531a55" tvg-name="Auto Motor Sport" group-title="Pluto TV",Auto Motor Sport
+#EXTINF:-1 tvg-id="ecaccc57-6818-4674-9e75-9b3f78d7c58e" tvg-name="Auto Motor Sport" group-title="Pluto TV",Auto Motor Sport
 https://jmp2.uk/plu-5f760c3d41aa2d0007bfde19.m3u8
 
 #EXTINF:-1 tvg-id="Awkward.de@DACH" tvg-name="Awkward" group-title="Pluto TV",Awkward
 https://jmp2.uk/plu-62bc1784120ba80007935aaa.m3u8
 
-#EXTINF:-1 tvg-id="13c1b7df-429b-4930-a1e7-5ae9d997a9bd" tvg-name="Ax Men Die Holzfäller (720p)" group-title="Pluto TV",Ax Men Die Holzfäller (720p)
+#EXTINF:-1 tvg-id="b1e2559b-ab3b-4358-9e0f-dab34ea767bb" tvg-name="Ax Men Die Holzfäller (720p)" group-title="Pluto TV",Ax Men Die Holzfäller (720p)
 https://jmp2.uk/plu-6914913274601d957ae35565.m3u8
 
-#EXTINF:-1 tvg-id="7732e1fe-47f1-4609-9729-6318c5a5ae96" tvg-name="Axel!" group-title="Pluto TV",Axel!
+#EXTINF:-1 tvg-id="b61c242b-76d9-424e-b4f2-9c0dc4de8d73" tvg-name="Axel!" group-title="Pluto TV",Axel!
 https://jmp2.uk/plu-667d63d236a2f90008f72269.m3u8
 
 #EXTINF:-1 tvg-id="BBCTravel.us@Germany" tvg-name="BBC Travel" group-title="Pluto TV",BBC Travel
@@ -37,22 +37,22 @@ https://jmp2.uk/plu-60e4519e6873180007d3cddb.m3u8
 #EXTINF:-1 tvg-id="Becker.de@DACH" tvg-name="Becker" group-title="Pluto TV",Becker
 https://jmp2.uk/plu-630348a54c48ce00077eb6c7.m3u8
 
-#EXTINF:-1 tvg-id="583685f1-eb74-4133-a7e5-e40fef71ea6b" tvg-name="Beverly Hills 90210" group-title="Pluto TV",Beverly Hills 90210
+#EXTINF:-1 tvg-id="b21754b2-a16f-4621-a118-944772084781" tvg-name="Beverly Hills 90210" group-title="Pluto TV",Beverly Hills 90210
 https://jmp2.uk/plu-60afb576053df900076fa2f0.m3u8
 
 #EXTINF:-1 tvg-id="BIGBROTHERCLASSIC.de@DACH" tvg-name="BIG BROTHER CLASSIC" group-title="Pluto TV",BIG BROTHER CLASSIC
 https://jmp2.uk/plu-663e09e4b18d700008e48dcf.m3u8
 
-#EXTINF:-1 tvg-id="b3b7500d-8bc7-44e0-8af1-3b9140582beb" tvg-name="Blue Mountain State" group-title="Pluto TV",Blue Mountain State
+#EXTINF:-1 tvg-id="78d96725-df8e-43a0-9709-a2f5ba472528" tvg-name="Blue Mountain State" group-title="Pluto TV",Blue Mountain State
 https://jmp2.uk/plu-67ff7dd84906b1acfad97330.m3u8
 
-#EXTINF:-1 tvg-id="d54881a0-8758-4be3-9731-0980c8f76f23" tvg-name="Bronco (720p)" group-title="Pluto TV",Bronco (720p)
+#EXTINF:-1 tvg-id="2bd3d39c-86af-4027-ba0c-b62eba8c6555" tvg-name="Bronco (720p)" group-title="Pluto TV",Bronco (720p)
 https://jmp2.uk/plu-684ac10236c9361b1977f7bc.m3u8
 
-#EXTINF:-1 tvg-id="a1031608-a765-4280-a740-ca73850bd365" tvg-name="BVB-Frauen" group-title="Pluto TV",BVB-Frauen
+#EXTINF:-1 tvg-id="5091c733-adad-4799-a009-65c44edc994f" tvg-name="BVB-Frauen" group-title="Pluto TV",BVB-Frauen
 https://jmp2.uk/plu-66337ea1307fa300082c28a0.m3u8
 
-#EXTINF:-1 tvg-id="6ff16583-0784-4c70-abbd-10af3148befd" tvg-name="Call My Agent!" group-title="Pluto TV",Call My Agent!
+#EXTINF:-1 tvg-id="0311508e-7386-49c9-8ba9-0cc208083c77" tvg-name="Call My Agent!" group-title="Pluto TV",Call My Agent!
 https://jmp2.uk/plu-69776f2b2c00406316a01945.m3u8
 
 #EXTINF:-1 tvg-id="CBSNews247.us@SD" tvg-name="CBS News 24/7" group-title="Pluto TV",CBS News 24/7
@@ -64,16 +64,16 @@ https://jmp2.uk/plu-5d4947590ba40f75dc29c26b.m3u8
 #EXTINF:-1 tvg-id="ChaosCity.us@Germany" tvg-name="Chaos City" group-title="Pluto TV",Chaos City
 https://jmp2.uk/plu-60afbad343e3840007164348.m3u8
 
-#EXTINF:-1 tvg-id="fc4dc74d-2d48-41da-9194-d72387d144b9" tvg-name="Cheers" group-title="Pluto TV",Cheers
+#EXTINF:-1 tvg-id="6489ba7e-835f-4207-9782-b7d89a1bb772" tvg-name="Cheers" group-title="Pluto TV",Cheers
 https://jmp2.uk/plu-611e7f224676bf00076a4d8d.m3u8
 
-#EXTINF:-1 tvg-id="f0178a0f-83fe-403b-ac6f-758e3d237106" tvg-name="CNN Headlines International" group-title="Pluto TV",CNN Headlines International
+#EXTINF:-1 tvg-id="d3e37fdb-17d4-4c62-a685-b799885d9520" tvg-name="CNN Headlines International" group-title="Pluto TV",CNN Headlines International
 https://jmp2.uk/plu-66337e365a402e00087eccaf.m3u8
 
-#EXTINF:-1 tvg-id="043f1f49-b998-4696-a5d2-96876b1fc64f" tvg-name="Comedy Central South Park" group-title="Pluto TV",Comedy Central South Park
+#EXTINF:-1 tvg-id="b8c100a6-63b1-4df1-924e-ea5c8a166ddd" tvg-name="Comedy Central South Park" group-title="Pluto TV",Comedy Central South Park
 https://jmp2.uk/plu-60c716084d842c00085f6e64.m3u8
 
-#EXTINF:-1 tvg-id="b60f15db-058e-4134-b3a1-2815163f462d" tvg-name="Dating hinter Gittern" group-title="Pluto TV",Dating hinter Gittern
+#EXTINF:-1 tvg-id="9a6a7dd5-79e2-4609-b5fc-c777cd021b45" tvg-name="Dating hinter Gittern" group-title="Pluto TV",Dating hinter Gittern
 https://jmp2.uk/plu-691b2b690d121b44ad4a53ef.m3u8
 
 #EXTINF:-1 tvg-id="DAZNDartsxPlutoTV.de@DACH" tvg-name="DAZN Darts x Pluto TV" group-title="Pluto TV",DAZN Darts x Pluto TV
@@ -82,124 +82,124 @@ https://jmp2.uk/plu-64b67f0424ade50008a3be17.m3u8
 #EXTINF:-1 tvg-id="DAZNHeldinnenxPlutoTV.de@DACH" tvg-name="DAZN Heldinnen x Pluto TV" group-title="Pluto TV",DAZN Heldinnen x Pluto TV
 https://jmp2.uk/plu-64afe50c5dc16600087f3227.m3u8
 
-#EXTINF:-1 tvg-id="ac732447-0c32-4323-ae8c-1bc30f3a16d0" tvg-name="Der Bergdoktor" group-title="Pluto TV",Der Bergdoktor
+#EXTINF:-1 tvg-id="30bf0e00-f48a-4be3-8bd6-6af95aca4f74" tvg-name="Der Bergdoktor" group-title="Pluto TV",Der Bergdoktor
 https://jmp2.uk/plu-69b0167477cdde1f05c8a625.m3u8
 
-#EXTINF:-1 tvg-id="d8561243-f4a3-45d5-92ee-d27911134941" tvg-name="Der Chef (720p)" group-title="Pluto TV",Der Chef (720p)
+#EXTINF:-1 tvg-id="124d47ed-3bda-4b87-ab41-bd32e2ff0995" tvg-name="Der Chef (720p)" group-title="Pluto TV",Der Chef (720p)
 https://jmp2.uk/plu-67dc21ce5a15c0759a07ee19.m3u8
 
-#EXTINF:-1 tvg-id="cd6391a4-72bf-4d31-87df-c5a895e8a319" tvg-name="Der Denver-Clan" group-title="Pluto TV",Der Denver-Clan
+#EXTINF:-1 tvg-id="b1d04157-ce8c-40c1-831e-8e9667c96732" tvg-name="Der Denver-Clan" group-title="Pluto TV",Der Denver-Clan
 https://jmp2.uk/plu-62cebd7302478b00073a6b71.m3u8
 
-#EXTINF:-1 tvg-id="d5b4c5d7-e50a-4759-8743-7a07ae9d6b3a" tvg-name="Die fliegenden Ärzte" group-title="Pluto TV",Die fliegenden Ärzte
+#EXTINF:-1 tvg-id="395298c6-566f-4966-bbe3-39c966b18d0b" tvg-name="Die fliegenden Ärzte" group-title="Pluto TV",Die fliegenden Ärzte
 https://jmp2.uk/plu-688734b9035d6ef9c34aac16.m3u8
 
-#EXTINF:-1 tvg-id="af55fd29-e515-4081-8c0c-58199a4993ec" tvg-name="Die glorreichen Sieben" group-title="Pluto TV",Die glorreichen Sieben
+#EXTINF:-1 tvg-id="a771c158-4fde-47f6-8179-f54d21ed16ac" tvg-name="Die glorreichen Sieben" group-title="Pluto TV",Die glorreichen Sieben
 https://jmp2.uk/plu-69c2ac2b14c0213702da7a29.m3u8
 
-#EXTINF:-1 tvg-id="4a250953-e234-4d0a-8e92-bc74488fb69a" tvg-name="Die Nanny" group-title="Pluto TV",Die Nanny
+#EXTINF:-1 tvg-id="0bca2a99-8a45-4d3a-9e52-d77f56e9111a" tvg-name="Die Nanny" group-title="Pluto TV",Die Nanny
 https://jmp2.uk/plu-66c6fc06489bab0008b6f9da.m3u8
 
-#EXTINF:-1 tvg-id="45d13f5a-5991-4582-947d-621222fe4be6" tvg-name="Die Sieben-Millionen-Dollar-Frau (684p)" group-title="Pluto TV",Die Sieben-Millionen-Dollar-Frau (684p)
+#EXTINF:-1 tvg-id="3a940fda-b63f-4a19-a816-2488f407b71b" tvg-name="Die Sieben-Millionen-Dollar-Frau (684p)" group-title="Pluto TV",Die Sieben-Millionen-Dollar-Frau (684p)
 https://jmp2.uk/plu-677fb078a4af36ad50111032.m3u8
 
-#EXTINF:-1 tvg-id="28572e8d-04b3-4866-aad5-122c38daf26d" tvg-name="Dominance FC TV" group-title="Pluto TV",Dominance FC TV
+#EXTINF:-1 tvg-id="a682aa84-e26e-47ff-b5b4-c9de9be2c852" tvg-name="Dominance FC TV" group-title="Pluto TV",Dominance FC TV
 https://jmp2.uk/plu-685aaec481c345899e4458bb.m3u8
 
-#EXTINF:-1 tvg-id="06c4879c-28e0-41fe-acee-1677cb525aee" tvg-name="Don Matteo (720p)" group-title="Pluto TV",Don Matteo (720p)
+#EXTINF:-1 tvg-id="deaae62a-439d-4fe4-9e8c-0f334bdb95eb" tvg-name="Don Matteo (720p)" group-title="Pluto TV",Don Matteo (720p)
 https://jmp2.uk/plu-686d004094a028da3aac8cb0.m3u8
 
 #EXTINF:-1 tvg-id="DrakeJosh.de@DACH" tvg-name="Drake & Josh" group-title="Pluto TV",Drake & Josh
 https://jmp2.uk/plu-65a67c494a10d800085cab06.m3u8
 
-#EXTINF:-1 tvg-id="7b55c2f2-d6b5-4003-9f0c-405ab1b94dfe" tvg-name="Dyn Sport Mix (720p)" group-title="Pluto TV",Dyn Sport Mix (720p)
+#EXTINF:-1 tvg-id="3e3450d0-c06a-4d3c-b4e0-003be6a67c9d" tvg-name="Dyn Sport Mix (720p)" group-title="Pluto TV",Dyn Sport Mix (720p)
 https://jmp2.uk/plu-6866525c8a412a0e95c438b4.m3u8
 
-#EXTINF:-1 tvg-id="00702b47-9496-42c4-a25b-879b29bd9e65" tvg-name="Ein Engel auf Erden" group-title="Pluto TV",Ein Engel auf Erden
+#EXTINF:-1 tvg-id="046a9f61-ad8f-4ac3-a4b4-2c5fce512686" tvg-name="Ein Engel auf Erden" group-title="Pluto TV",Ein Engel auf Erden
 https://jmp2.uk/plu-622f487722d9d400075f74dd.m3u8
 
-#EXTINF:-1 tvg-id="436d0464-7c34-4520-8227-08f86c039ee9" tvg-name="Eine himmlische Familie" group-title="Pluto TV",Eine himmlische Familie
+#EXTINF:-1 tvg-id="64e3ee2e-3617-4108-8784-cd6a76baefe9" tvg-name="Eine himmlische Familie" group-title="Pluto TV",Eine himmlische Familie
 https://jmp2.uk/plu-66a244d5cd0d3100083b1e47.m3u8
 
-#EXTINF:-1 tvg-id="ca1edfd4-94ff-4d8c-9b27-0bc7dfcf625b" tvg-name="Eine schrecklich nette Familie" group-title="Pluto TV",Eine schrecklich nette Familie
+#EXTINF:-1 tvg-id="1ecb3efc-57c5-47cb-8bbb-4811c4bc9ffb" tvg-name="Eine schrecklich nette Familie" group-title="Pluto TV",Eine schrecklich nette Familie
 https://jmp2.uk/plu-67a324d221af380008105d6f.m3u8
 
 #EXTINF:-1 tvg-id="EuronewsGerman.fr@SD" tvg-name="Euronews (720p)" group-title="Pluto TV",Euronews (720p)
 https://jmp2.uk/plu-6639d7d4b18d700008da5316.m3u8
 
-#EXTINF:-1 tvg-id="c9b1c5d8-9062-494e-9f09-d472716836ca" tvg-name="F.B.I. Files" group-title="Pluto TV",F.B.I. Files
+#EXTINF:-1 tvg-id="cb277ca7-a348-4f8a-8ec9-08312d447d45" tvg-name="F.B.I. Files" group-title="Pluto TV",F.B.I. Files
 https://jmp2.uk/plu-64eddce19001910008df22b8.m3u8
 
-#EXTINF:-1 tvg-id="0f03d2e9-a792-436a-8761-0d0c5572c3b5" tvg-name="Farmland TV (720p)" group-title="Pluto TV",Farmland TV (720p)
+#EXTINF:-1 tvg-id="e0c6a624-86ce-472b-b9e7-debd5e98d2f1" tvg-name="Farmland TV (720p)" group-title="Pluto TV",Farmland TV (720p)
 https://jmp2.uk/plu-663a15d7cb3ea10008edac88.m3u8
 
 #EXTINF:-1 tvg-id="FIFAPlus.uk@English" tvg-name="FIFA+ (720p)" group-title="Pluto TV",FIFA+ (720p)
 https://jmp2.uk/plu-660bfc032433010008def35a.m3u8
 
-#EXTINF:-1 tvg-id="6a2342f2-4d92-4833-807f-9f1c16993065" tvg-name="Filmgold (720p)" group-title="Pluto TV",Filmgold (720p)
+#EXTINF:-1 tvg-id="72044aeb-ceef-4f2d-89de-01d24d24f9be" tvg-name="Filmgold (720p)" group-title="Pluto TV",Filmgold (720p)
 https://jmp2.uk/plu-6305ca798bd95300072d2f93.m3u8
 
-#EXTINF:-1 tvg-id="c65a9f68-d936-464b-8ed9-df1a6ec7fd36" tvg-name="Flipper" group-title="Pluto TV",Flipper
+#EXTINF:-1 tvg-id="6eaf13b9-81e3-400b-bc1c-8d68e977f647" tvg-name="Flipper" group-title="Pluto TV",Flipper
 https://jmp2.uk/plu-68d277fb12bf71eaaed3e9f1.m3u8
 
-#EXTINF:-1 tvg-id="916c5391-25f5-4d21-b536-826ba59aa45b" tvg-name="Fluss-Monster" group-title="Pluto TV",Fluss-Monster
+#EXTINF:-1 tvg-id="72c7c06b-96a1-41c3-9fa0-f7cfa10ac6b4" tvg-name="Fluss-Monster" group-title="Pluto TV",Fluss-Monster
 https://jmp2.uk/plu-62a0b2aff4cf470007e47e29.m3u8
 
-#EXTINF:-1 tvg-id="a50e0209-57e1-473e-8f9e-9feec92cbc46" tvg-name="Frasier" group-title="Pluto TV",Frasier
+#EXTINF:-1 tvg-id="b8dc9ccc-77db-4413-b1da-ce94f49230bf" tvg-name="Frasier" group-title="Pluto TV",Frasier
 https://jmp2.uk/plu-62cebf042ffc6d0007c4e59a.m3u8
 
-#EXTINF:-1 tvg-id="a9b9deab-676f-4deb-babf-281922e4ccdd" tvg-name="Fury" group-title="Pluto TV",Fury
+#EXTINF:-1 tvg-id="7d3f9a4e-ffdd-4f41-ba6e-8219bf235c8c" tvg-name="Fury" group-title="Pluto TV",Fury
 https://jmp2.uk/plu-6270ea4345f5bc0007823048.m3u8
 
 #EXTINF:-1 tvg-id="GermanyShore.de@DACH" tvg-name="Germany Shore" group-title="Pluto TV",Germany Shore
 https://jmp2.uk/plu-6447dea7e94c380008dba94c.m3u8
 
-#EXTINF:-1 tvg-id="82471fe4-5d57-4adf-ba22-1dbcdb055cd3" tvg-name="Gigolos" group-title="Pluto TV",Gigolos
+#EXTINF:-1 tvg-id="3f77f327-6d10-4b0f-98be-6898a7e19f54" tvg-name="Gigolos" group-title="Pluto TV",Gigolos
 https://jmp2.uk/plu-68d27437e6767bdeb23f0336.m3u8
 
-#EXTINF:-1 tvg-id="86a63d62-21b9-41a1-a8a2-f3625fc44a77" tvg-name="Hausmeister Krause" group-title="Pluto TV",Hausmeister Krause
+#EXTINF:-1 tvg-id="b33f1363-225c-422c-b199-fff18ef494fa" tvg-name="Hausmeister Krause" group-title="Pluto TV",Hausmeister Krause
 https://jmp2.uk/plu-622f6faf65be650007f57aab.m3u8
 
 #EXTINF:-1 tvg-id="HellsKitchen.us@UK" tvg-name="Hell's Kitchen (720p)" group-title="Pluto TV",Hell's Kitchen (720p)
 https://jmp2.uk/plu-644257fe7cb4b100081ed874.m3u8
 
-#EXTINF:-1 tvg-id="f668790e-12df-42d2-9d5f-3b2d7a5c5ab8" tvg-name="iCarly" group-title="Pluto TV",iCarly
+#EXTINF:-1 tvg-id="c46f330a-4d88-4bba-89ee-e5a378acfe12" tvg-name="iCarly" group-title="Pluto TV",iCarly
 https://jmp2.uk/plu-5e8b580a233dc90007f0cb9d.m3u8
 
 #EXTINF:-1 tvg-id="IcePilots.us@Germany" tvg-name="Ice Pilots" group-title="Pluto TV",Ice Pilots
 https://jmp2.uk/plu-5ce40f42ba7f7f5ea9518fe1.m3u8
 
-#EXTINF:-1 tvg-id="ada878d9-5d47-4b57-9748-ae2be93ed060" tvg-name="Just.fishing" group-title="Pluto TV",Just.fishing
+#EXTINF:-1 tvg-id="8aaf596e-4e3b-4686-afe4-9b521c121a9e" tvg-name="Just.fishing" group-title="Pluto TV",Just.fishing
 https://jmp2.uk/plu-61b33085897b9d000702b72e.m3u8
 
-#EXTINF:-1 tvg-id="3c628cfc-e061-41c1-bfb2-36ceb9129528" tvg-name="KultKrimi" group-title="Pluto TV",KultKrimi
+#EXTINF:-1 tvg-id="9224e5ed-4286-4b5f-8302-f41c2b73f7dd" tvg-name="KultKrimi" group-title="Pluto TV",KultKrimi
 https://jmp2.uk/plu-5cb5cfe5caf83414128f209e.m3u8
 
-#EXTINF:-1 tvg-id="edad618b-9ad3-4d0d-961e-dafbe085f2eb" tvg-name="KultKrimi: Der Alte" group-title="Pluto TV",KultKrimi: Der Alte
+#EXTINF:-1 tvg-id="f3bab109-c22d-4ba5-809c-625b3d497ab4" tvg-name="KultKrimi: Der Alte" group-title="Pluto TV",KultKrimi: Der Alte
 https://jmp2.uk/plu-65dde5ef28730900089af7cf.m3u8
 
-#EXTINF:-1 tvg-id="ec3169ad-181b-4a39-85d7-3f9f4673d1fe" tvg-name="KultKrimi: Der Kommissar" group-title="Pluto TV",KultKrimi: Der Kommissar
+#EXTINF:-1 tvg-id="5c046603-27ec-4281-9c88-66c6e1531d5b" tvg-name="KultKrimi: Der Kommissar" group-title="Pluto TV",KultKrimi: Der Kommissar
 https://jmp2.uk/plu-65dde626ec9fda0008b3dc89.m3u8
 
-#EXTINF:-1 tvg-id="62375d76-d208-49b2-a11f-d3c1a43a0b6e" tvg-name="KultKrimi: Derrick" group-title="Pluto TV",KultKrimi: Derrick
+#EXTINF:-1 tvg-id="9f662bc5-e23d-44de-b520-199d8888bb26" tvg-name="KultKrimi: Derrick" group-title="Pluto TV",KultKrimi: Derrick
 https://jmp2.uk/plu-65dde5848145cb00083277f6.m3u8
 
-#EXTINF:-1 tvg-id="b9c08d4d-4d32-43c0-bf10-233c5a76d235" tvg-name="KultKrimi: Die Rettungsflieger" group-title="Pluto TV",KultKrimi: Die Rettungsflieger
+#EXTINF:-1 tvg-id="08f22972-f334-43ee-a2dc-f44be30db2ad" tvg-name="KultKrimi: Die Rettungsflieger" group-title="Pluto TV",KultKrimi: Die Rettungsflieger
 https://jmp2.uk/plu-67ed0c86f7c5d70b90889a51.m3u8
 
-#EXTINF:-1 tvg-id="c8a3123c-db16-492d-8812-34764937c85b" tvg-name="KultKrimi: Ein Fall für zwei" group-title="Pluto TV",KultKrimi: Ein Fall für zwei
+#EXTINF:-1 tvg-id="cb1a4e22-7c00-4152-889e-8c39e00db5b3" tvg-name="KultKrimi: Ein Fall für zwei" group-title="Pluto TV",KultKrimi: Ein Fall für zwei
 https://jmp2.uk/plu-68590366010ddd78ef837d29.m3u8
 
-#EXTINF:-1 tvg-id="bf27aebe-04ab-407e-943b-9c831bbfb067" tvg-name="KultKrimi: Küstenwache" group-title="Pluto TV",KultKrimi: Küstenwache
+#EXTINF:-1 tvg-id="9191e112-751f-4946-bbb0-f219119d8d04" tvg-name="KultKrimi: Küstenwache" group-title="Pluto TV",KultKrimi: Küstenwache
 https://jmp2.uk/plu-67ebbdced2832b463faa1e79.m3u8
 
-#EXTINF:-1 tvg-id="5f62f3a2-28c7-4f43-ae8d-cb4a03b28173" tvg-name="Ladykracher" group-title="Pluto TV",Ladykracher
+#EXTINF:-1 tvg-id="800027d6-972a-48d5-a5f1-aaba8b95a62b" tvg-name="Ladykracher" group-title="Pluto TV",Ladykracher
 https://jmp2.uk/plu-667d3534ca74680008696051.m3u8
 
-#EXTINF:-1 tvg-id="539b2f33-8ed3-4f93-904e-a01d865ddd21" tvg-name="Liebe Sünde" group-title="Pluto TV",Liebe Sünde
+#EXTINF:-1 tvg-id="d9f3ffaf-1d88-4857-a7d7-71742c0e2673" tvg-name="Liebe Sünde" group-title="Pluto TV",Liebe Sünde
 https://jmp2.uk/plu-68d276ce59fd82da32267d0d.m3u8
 
-#EXTINF:-1 tvg-id="89ec20e3-7aa4-4680-8561-776342ce6ae0" tvg-name="Love Boat" group-title="Pluto TV",Love Boat
+#EXTINF:-1 tvg-id="4544cebf-a808-4e58-8ac8-a1b6cf1e82fe" tvg-name="Love Boat" group-title="Pluto TV",Love Boat
 https://jmp2.uk/plu-655ca3d1fbc15b00081f1186.m3u8
 
 #EXTINF:-1 tvg-id="McLeodsTochter.de@DACH" tvg-name="McLeods Töchter" group-title="Pluto TV",McLeods Töchter
@@ -208,40 +208,40 @@ https://jmp2.uk/plu-66c6fcfc6838ee00085beb1a.m3u8
 #EXTINF:-1 tvg-id="PlutoTVMelrosePlace.us@Spain" tvg-name="Melrose Place" group-title="Pluto TV",Melrose Place
 https://jmp2.uk/plu-64be745340962900080b55e7.m3u8
 
-#EXTINF:-1 tvg-id="4cfe36d5-5f51-4b33-9ede-1b0e2d85616f" tvg-name="Merhaba Türkische Serien (720p)" group-title="Pluto TV",Merhaba Türkische Serien (720p)
+#EXTINF:-1 tvg-id="f8c4862c-a423-445c-8b81-7d42dcf8aa46" tvg-name="Merhaba Türkische Serien (720p)" group-title="Pluto TV",Merhaba Türkische Serien (720p)
 https://jmp2.uk/plu-6864e8f264d94c1425fb4563.m3u8
 
-#EXTINF:-1 tvg-id="8437784d-a5bd-4915-9198-3f59983bf514" tvg-name="Mission Impossible" group-title="Pluto TV",Mission Impossible
+#EXTINF:-1 tvg-id="7b1d7730-52ab-44fa-a988-4c53083d7ca5" tvg-name="Mission Impossible" group-title="Pluto TV",Mission Impossible
 https://jmp2.uk/plu-634fe5afece2e60007c9d8b8.m3u8
 
-#EXTINF:-1 tvg-id="1f3ece75-6c05-46ea-9350-727934759362" tvg-name="Missions" group-title="Pluto TV",Missions
+#EXTINF:-1 tvg-id="3a4dbe1c-737f-46b1-ace9-27f215c5da3c" tvg-name="Missions" group-title="Pluto TV",Missions
 https://jmp2.uk/plu-6824539e1295f98347e95242.m3u8
 
-#EXTINF:-1 tvg-id="9e7d3b6e-bd7b-420c-ac17-cb1b00404297" tvg-name="MODUS Super Series Darts (720p)" group-title="Pluto TV",MODUS Super Series Darts (720p)
+#EXTINF:-1 tvg-id="390ceb82-069c-49f1-b6ba-930821913fbc" tvg-name="MODUS Super Series Darts (720p)" group-title="Pluto TV",MODUS Super Series Darts (720p)
 https://jmp2.uk/plu-66337e6ba0a74e000889563b.m3u8
 
-#EXTINF:-1 tvg-id="dc7c3577-0386-4f24-95c8-1a3299ec1920" tvg-name="Mork vom Ork" group-title="Pluto TV",Mork vom Ork
+#EXTINF:-1 tvg-id="676a3619-c1a5-4d7d-a840-56c71a7205c6" tvg-name="Mork vom Ork" group-title="Pluto TV",Mork vom Ork
 https://jmp2.uk/plu-642ad2127ef83900085f8910.m3u8
 
 #EXTINF:-1 tvg-id="Moviedome.us@Germany" tvg-name="MOVIEDOME (720p)" group-title="Pluto TV",MOVIEDOME (720p)
 https://jmp2.uk/plu-615c1e5ce3039400070a0547.m3u8
 
-#EXTINF:-1 tvg-id="5fb1b2f2-7d9b-4fd5-adc5-56839d0a5b67" tvg-name="MTV Catfish TV Show (720p)" group-title="Pluto TV",MTV Catfish TV Show (720p)
+#EXTINF:-1 tvg-id="ce03548b-2d4c-4fc4-aaf0-2f1a85327e72" tvg-name="MTV Catfish TV Show (720p)" group-title="Pluto TV",MTV Catfish TV Show (720p)
 https://jmp2.uk/plu-5db6a697d5f34a000934cd13.m3u8
 
-#EXTINF:-1 tvg-id="aca575f0-e6c6-4eeb-9f07-a76ac005ae79" tvg-name="MTV Dating (720p)" group-title="Pluto TV",MTV Dating (720p)
+#EXTINF:-1 tvg-id="6ed783bc-c478-40c4-95a8-6423e33587d3" tvg-name="MTV Dating (720p)" group-title="Pluto TV",MTV Dating (720p)
 https://jmp2.uk/plu-5caf330ea5068259a32320fd.m3u8
 
-#EXTINF:-1 tvg-id="30d5f72e-8120-4fac-bf23-347d158af211" tvg-name="MTV Pluto TV" group-title="Pluto TV",MTV Pluto TV
+#EXTINF:-1 tvg-id="ce72684e-3c46-4fff-8ed5-39d729318878" tvg-name="MTV Pluto TV" group-title="Pluto TV",MTV Pluto TV
 https://jmp2.uk/plu-5caf325764025859afdd6c4d.m3u8
 
-#EXTINF:-1 tvg-id="a126aab1-9185-4503-aa07-a719b4958969" tvg-name="MTV Reality (720p)" group-title="Pluto TV",MTV Reality (720p)
+#EXTINF:-1 tvg-id="7e6e68d3-f894-4e4c-a1b8-300be6cb2695" tvg-name="MTV Reality (720p)" group-title="Pluto TV",MTV Reality (720p)
 https://jmp2.uk/plu-685136fb33a52de120bbb086.m3u8
 
-#EXTINF:-1 tvg-id="de081917-53f7-4015-b007-9cdc172b39ba" tvg-name="MTV Ridiculousness" group-title="Pluto TV",MTV Ridiculousness
+#EXTINF:-1 tvg-id="00cd6a2d-19b8-4c54-8189-6df10d609a66" tvg-name="MTV Ridiculousness" group-title="Pluto TV",MTV Ridiculousness
 https://jmp2.uk/plu-5f9847fd513250000728a9a5.m3u8
 
-#EXTINF:-1 tvg-id="1ab0d7e5-96ca-4d7a-91b9-858f7a708151" tvg-name="MTV Teen Mom (720p)" group-title="Pluto TV",MTV Teen Mom (720p)
+#EXTINF:-1 tvg-id="f6778ce2-9b81-4c79-9f40-3359ca992352" tvg-name="MTV Teen Mom (720p)" group-title="Pluto TV",MTV Teen Mom (720p)
 https://jmp2.uk/plu-5cffcf5686dfe15595fb3f56.m3u8
 
 #EXTINF:-1 tvg-id="N24Doku.de@SD" tvg-name="N24 Doku" group-title="Pluto TV",N24 Doku
@@ -256,19 +256,19 @@ https://jmp2.uk/plu-67f3eb1c443f0671bc03ece8.m3u8
 #EXTINF:-1 tvg-id="NickelodeonClassics.de@DACH" tvg-name="Nickelodeon Classics (720p)" group-title="Pluto TV",Nickelodeon Classics (720p)
 https://jmp2.uk/plu-67f3eb800a1beb98767ca748.m3u8
 
-#EXTINF:-1 tvg-id="7ea6118d-63cb-49f7-8231-4fb44d0aebe7" tvg-name="Nickelodeon Teen (720p)" group-title="Pluto TV",Nickelodeon Teen (720p)
+#EXTINF:-1 tvg-id="ccbad35d-f8e2-40f0-9863-56ad43524606" tvg-name="Nickelodeon Teen (720p)" group-title="Pluto TV",Nickelodeon Teen (720p)
 https://jmp2.uk/plu-5f0d668b872e4400073acc68.m3u8
 
-#EXTINF:-1 tvg-id="f094b540-7342-4496-a4c0-0f00312d8ae2" tvg-name="Nickelodeon Toons (720p)" group-title="Pluto TV",Nickelodeon Toons (720p)
+#EXTINF:-1 tvg-id="ed16dfb4-3672-40e4-a274-fa5655edbe54" tvg-name="Nickelodeon Toons (720p)" group-title="Pluto TV",Nickelodeon Toons (720p)
 https://jmp2.uk/plu-5ede448d3d50590007a4419e.m3u8
 
-#EXTINF:-1 tvg-id="c0293116-70a4-44c4-9fae-2a2289c09453" tvg-name="Pastewka" group-title="Pluto TV",Pastewka
+#EXTINF:-1 tvg-id="d34e3de1-6c97-4492-984a-370221c39bd4" tvg-name="Pastewka" group-title="Pluto TV",Pastewka
 https://jmp2.uk/plu-686cfef52704ca31d85c4bf1.m3u8
 
-#EXTINF:-1 tvg-id="dbd2e16a-101c-468c-9810-074caf7b2499" tvg-name="Perry Mason" group-title="Pluto TV",Perry Mason
+#EXTINF:-1 tvg-id="05fc2187-5da1-41e6-9f54-01bf58c47e55" tvg-name="Perry Mason" group-title="Pluto TV",Perry Mason
 https://jmp2.uk/plu-64eddc3485efec00085b0369.m3u8
 
-#EXTINF:-1 tvg-id="1ac1823c-ee94-4e26-b219-330ad0ef4226" tvg-name="Pluto TV Action" group-title="Pluto TV",Pluto TV Action
+#EXTINF:-1 tvg-id="01eef46f-2de1-4df2-8b8d-f45caab134c5" tvg-name="Pluto TV Action" group-title="Pluto TV",Pluto TV Action
 https://jmp2.uk/plu-65004605110545000842035d.m3u8
 
 #EXTINF:-1 tvg-id="PlutoTVAdultAnimation.de@DACH" tvg-name="Pluto TV Adult Animation" group-title="Pluto TV",Pluto TV Adult Animation
@@ -277,7 +277,7 @@ https://jmp2.uk/plu-67f68bd2135aeda9ddf0ef54.m3u8
 #EXTINF:-1 tvg-id="PlutoTVAnimals.de@DACH" tvg-name="Pluto TV Animals" group-title="Pluto TV",Pluto TV Animals
 https://jmp2.uk/plu-5d767ae7b456c8cf265ce922.m3u8
 
-#EXTINF:-1 tvg-id="8f094567-dbe2-44bd-a2b5-d353b9aa78d1" tvg-name="Pluto TV Anime" group-title="Pluto TV",Pluto TV Anime
+#EXTINF:-1 tvg-id="76ce2ce8-cf1b-4ab8-b6d3-f538757f94e1" tvg-name="Pluto TV Anime" group-title="Pluto TV",Pluto TV Anime
 https://jmp2.uk/plu-608181d420fc8500075f612a.m3u8
 
 #EXTINF:-1 tvg-id="PlutoTVBritischeSerien.de@DACH" tvg-name="Pluto TV Britische Serien" group-title="Pluto TV",Pluto TV Britische Serien
@@ -301,10 +301,10 @@ https://jmp2.uk/plu-5dc280c9aa218c0009724b4b.m3u8
 #EXTINF:-1 tvg-id="PlutoTVHaialarm.de@DACH" tvg-name="Pluto TV Haialarm" group-title="Pluto TV",Pluto TV Haialarm
 https://jmp2.uk/plu-69b015c5d29cc97de7da4af8.m3u8
 
-#EXTINF:-1 tvg-id="a69c006d-8c56-4d03-98f7-36b0cde9a5ab" tvg-name="Pluto TV History" group-title="Pluto TV",Pluto TV History
+#EXTINF:-1 tvg-id="ac8ad773-0514-4410-a182-abcdcd50e43e" tvg-name="Pluto TV History" group-title="Pluto TV",Pluto TV History
 https://jmp2.uk/plu-5d767b1c126c65d0a307355f.m3u8
 
-#EXTINF:-1 tvg-id="4fa259b8-0219-457e-a84e-441849111482" tvg-name="Pluto TV Horror" group-title="Pluto TV",Pluto TV Horror
+#EXTINF:-1 tvg-id="5b9cb218-8c32-40db-8e89-3bee5e7c6d06" tvg-name="Pluto TV Horror" group-title="Pluto TV",Pluto TV Horror
 https://jmp2.uk/plu-62f4f4b88157cf00075c22db.m3u8
 
 #EXTINF:-1 tvg-id="PlutoTVHorrorSerien.de@DACH" tvg-name="Pluto TV Horror-Serien" group-title="Pluto TV",Pluto TV Horror-Serien
@@ -325,19 +325,19 @@ https://jmp2.uk/plu-617aad99b68ef100072608cd.m3u8
 #EXTINF:-1 tvg-id="PlutoTVNature.de@DACH" tvg-name="Pluto TV Nature" group-title="Pluto TV",Pluto TV Nature
 https://jmp2.uk/plu-5be1c3f9851dd5632e2c91b2.m3u8
 
-#EXTINF:-1 tvg-id="ed34c9ed-262b-4b43-9efd-7ac6275e88eb" tvg-name="Pluto TV Paranormal" group-title="Pluto TV",Pluto TV Paranormal
+#EXTINF:-1 tvg-id="dcba046a-62f5-47f8-bbb5-bb6dca2ce53c" tvg-name="Pluto TV Paranormal" group-title="Pluto TV",Pluto TV Paranormal
 https://jmp2.uk/plu-5f98487036af340008da1e37.m3u8
 
 #EXTINF:-1 tvg-id="PlutoTVPolizeiserien.de@DACH" tvg-name="Pluto TV Polizeiserien" group-title="Pluto TV",Pluto TV Polizeiserien
 https://jmp2.uk/plu-64be64445dc166000899ce75.m3u8
 
-#EXTINF:-1 tvg-id="0939eb13-fb8d-4228-99d2-c13a99e8b0db" tvg-name="Pluto TV Romance" group-title="Pluto TV",Pluto TV Romance
+#EXTINF:-1 tvg-id="3558536b-827b-42a6-9fb7-3356ab23beb1" tvg-name="Pluto TV Romance" group-title="Pluto TV",Pluto TV Romance
 https://jmp2.uk/plu-5dc287ce3086a20009f5024c.m3u8
 
-#EXTINF:-1 tvg-id="f05fc0d0-ff88-4d00-b15e-dfb5ce4c15bb" tvg-name="Pluto TV Sci-Fi" group-title="Pluto TV",Pluto TV Sci-Fi
+#EXTINF:-1 tvg-id="8b1bd7e6-0a61-41b1-ad36-10ad5294c5f6" tvg-name="Pluto TV Sci-Fi" group-title="Pluto TV",Pluto TV Sci-Fi
 https://jmp2.uk/plu-60ed498c4248a400077c0b9d.m3u8
 
-#EXTINF:-1 tvg-id="7461f8a7-e22f-4144-871a-d590fd9e7c68" tvg-name="Pluto TV Science" group-title="Pluto TV",Pluto TV Science
+#EXTINF:-1 tvg-id="86bcda0d-32cd-4d79-8db4-85253da37351" tvg-name="Pluto TV Science" group-title="Pluto TV",Pluto TV Science
 https://jmp2.uk/plu-5d767b4889bca2ce7b73ef2e.m3u8
 
 #EXTINF:-1 tvg-id="PlutoTVSerie.de@DACH" tvg-name="Pluto TV Serie" group-title="Pluto TV",Pluto TV Serie
@@ -346,7 +346,7 @@ https://jmp2.uk/plu-5dc190f7bfed110009d934c3.m3u8
 #EXTINF:-1 tvg-id="PlutoTVSitcoms.de@DACH" tvg-name="Pluto TV Sitcoms" group-title="Pluto TV",Pluto TV Sitcoms
 https://jmp2.uk/plu-5d767ab2b456c8cf265ce921.m3u8
 
-#EXTINF:-1 tvg-id="5ca8f811-bc95-41ae-89c7-5ec4f422601d" tvg-name="Pluto TV Snooker 900 (720p)" group-title="Pluto TV",Pluto TV Snooker 900 (720p)
+#EXTINF:-1 tvg-id="eacdb5b5-5e65-45b5-bae4-f70ba42e8db0" tvg-name="Pluto TV Snooker 900 (720p)" group-title="Pluto TV",Pluto TV Snooker 900 (720p)
 https://jmp2.uk/plu-68ac5543a1ac0c90f2c8943e.m3u8
 
 #EXTINF:-1 tvg-id="PlutoTVSpace.de@DACH" tvg-name="Pluto TV Space" group-title="Pluto TV",Pluto TV Space
@@ -358,7 +358,7 @@ https://jmp2.uk/plu-6152ee71bf99590007893a11.m3u8
 #EXTINF:-1 tvg-id="PlutoTVStarTrekAnimation.de@DACH" tvg-name="Pluto TV Star Trek: Animation" group-title="Pluto TV",Pluto TV Star Trek: Animation
 https://jmp2.uk/plu-69492467ae33e24d916e56cf.m3u8
 
-#EXTINF:-1 tvg-id="9b1e8303-ea57-4a4d-a70a-d2a1dc434967" tvg-name="Pluto TV True Crime" group-title="Pluto TV",Pluto TV True Crime
+#EXTINF:-1 tvg-id="55f50888-717f-416f-88f8-08216ec9b5f5" tvg-name="Pluto TV True Crime" group-title="Pluto TV",Pluto TV True Crime
 https://jmp2.uk/plu-615333098185f00008715a56.m3u8
 
 #EXTINF:-1 tvg-id="PlutoTVWestern.de@DACH" tvg-name="Pluto TV Western" group-title="Pluto TV",Pluto TV Western
@@ -367,61 +367,61 @@ https://jmp2.uk/plu-630dd3b2605f140007e002f5.m3u8
 #EXTINF:-1 tvg-id="PlutoTVWesternSerien.de@DACH" tvg-name="Pluto TV Western Serien" group-title="Pluto TV",Pluto TV Western Serien
 https://jmp2.uk/plu-682453215c646751955e1204.m3u8
 
-#EXTINF:-1 tvg-id="88aad35a-cd79-4fbb-9da2-0e1e68cfa6c8" tvg-name="Profiling Paris" group-title="Pluto TV",Profiling Paris
+#EXTINF:-1 tvg-id="14933282-2b94-4d60-8af0-13ada3a47805" tvg-name="Profiling Paris" group-title="Pluto TV",Profiling Paris
 https://jmp2.uk/plu-67d984c989788ef7f058b084.m3u8
 
-#EXTINF:-1 tvg-id="8f0922b8-e64b-46db-82d5-a523242efb24" tvg-name="Quantum Leap (720p)" group-title="Pluto TV",Quantum Leap (720p)
+#EXTINF:-1 tvg-id="ab17a608-24de-4fa3-bebd-2aa39a9d4ee1" tvg-name="Quantum Leap (720p)" group-title="Pluto TV",Quantum Leap (720p)
 https://jmp2.uk/plu-677fafd91da79bfe4fb0b4ec.m3u8
 
-#EXTINF:-1 tvg-id="46149cec-27e3-441f-b779-c09199fe7f4a" tvg-name="Rauchende Colts" group-title="Pluto TV",Rauchende Colts
+#EXTINF:-1 tvg-id="1c6ba652-623c-4bc9-9fab-4214d335038f" tvg-name="Rauchende Colts" group-title="Pluto TV",Rauchende Colts
 https://jmp2.uk/plu-638f2bc7bc363100072f02dd.m3u8
 
-#EXTINF:-1 tvg-id="ef13b945-78f4-4c07-afd7-da9555b8fc7e" tvg-name="Rawhide Tausend Meilen Staub" group-title="Pluto TV",Rawhide Tausend Meilen Staub
+#EXTINF:-1 tvg-id="a6bf6cce-b15f-42b3-8479-dffd40fc04cd" tvg-name="Rawhide Tausend Meilen Staub" group-title="Pluto TV",Rawhide Tausend Meilen Staub
 https://jmp2.uk/plu-638f2983dcd9100008c2374d.m3u8
 
 #EXTINF:-1 tvg-id="RedBullTV.at@DE" tvg-name="Red Bull TV DE (720p)" group-title="Pluto TV",Red Bull TV DE (720p)
 https://jmp2.uk/plu-5e7cb84a172a0f0007da69e4.m3u8
 
-#EXTINF:-1 tvg-id="f49c0cd0-db0b-47fd-b0c9-514cf738cc00" tvg-name="Red Shoe Diaries" group-title="Pluto TV",Red Shoe Diaries
+#EXTINF:-1 tvg-id="982c80a0-a2dc-45a5-a6ef-19ce179c0be8" tvg-name="Red Shoe Diaries" group-title="Pluto TV",Red Shoe Diaries
 https://jmp2.uk/plu-645a0ddfe1979c00086d83ff.m3u8
 
-#EXTINF:-1 tvg-id="78b173d6-1e02-497e-a34c-4023081d9966" tvg-name="Rules of Engagement" group-title="Pluto TV",Rules of Engagement
+#EXTINF:-1 tvg-id="22ea36c3-6b95-4dbc-8948-de7ccbee61d9" tvg-name="Rules of Engagement" group-title="Pluto TV",Rules of Engagement
 https://jmp2.uk/plu-64be635a40962900080aaca5.m3u8
 
 #EXTINF:-1 tvg-id="SabrinaTotalverhext.de@DACH" tvg-name="Sabrina Total verhext!" group-title="Pluto TV",Sabrina Total verhext!
 https://jmp2.uk/plu-622f40c901d4b70007ad7609.m3u8
 
-#EXTINF:-1 tvg-id="66ebefb2-a292-44a1-8895-8f253bf39ac4" tvg-name="Saving Hope" group-title="Pluto TV",Saving Hope
+#EXTINF:-1 tvg-id="f8f66285-4803-4324-8ae8-74d0f4acb8f7" tvg-name="Saving Hope" group-title="Pluto TV",Saving Hope
 https://jmp2.uk/plu-666fe4768768aa0008c31ddf.m3u8
 
-#EXTINF:-1 tvg-id="080a92f0-c04c-4253-ad7c-b41d83013fb3" tvg-name="Schlosshotel Orth" group-title="Pluto TV",Schlosshotel Orth
+#EXTINF:-1 tvg-id="7ef9e6a4-0434-40fb-af7c-c80e707b51fc" tvg-name="Schlosshotel Orth" group-title="Pluto TV",Schlosshotel Orth
 https://jmp2.uk/plu-69b01641a9b840a456a11c18.m3u8
 
-#EXTINF:-1 tvg-id="454bb5ae-d4f3-4e03-9aaf-3f919e373874" tvg-name="Schnell ermittelt" group-title="Pluto TV",Schnell ermittelt
+#EXTINF:-1 tvg-id="852bf3c5-f2f4-468d-aaaa-793358aca3a8" tvg-name="Schnell ermittelt" group-title="Pluto TV",Schnell ermittelt
 https://jmp2.uk/plu-69b968a58323ef2714d1aa36.m3u8
 
-#EXTINF:-1 tvg-id="78c6cbaf-3bda-4f38-bd4f-9ea9c3b5ee0f" tvg-name="Sea Patrol" group-title="Pluto TV",Sea Patrol
+#EXTINF:-1 tvg-id="6b36b04b-ce73-4847-a748-5a0e80e31928" tvg-name="Sea Patrol" group-title="Pluto TV",Sea Patrol
 https://jmp2.uk/plu-688735087b2cf33d01a2d411.m3u8
 
-#EXTINF:-1 tvg-id="556ae5ad-2b18-4a78-b0b7-552502b6c0a4" tvg-name="Seaquest" group-title="Pluto TV",Seaquest
+#EXTINF:-1 tvg-id="201212e9-a2fd-45e0-b6e0-231e48dc8df4" tvg-name="Seaquest" group-title="Pluto TV",Seaquest
 https://jmp2.uk/plu-69b14863dd687227e1e4b6b2.m3u8
 
 #EXTINF:-1 tvg-id="SouthParkButtersCollection.de@DACH" tvg-name="South Park: Butters Collection" group-title="Pluto TV",South Park: Butters Collection
 https://jmp2.uk/plu-646b14a0e94c3800082a8d3a.m3u8
 
-#EXTINF:-1 tvg-id="cd561209-fcd0-40a4-a50b-2863d7ac3c01" tvg-name="South Park: Cartman Collection" group-title="Pluto TV",South Park: Cartman Collection
+#EXTINF:-1 tvg-id="010ad178-e009-41ac-831b-7ff2b14dc4d8" tvg-name="South Park: Cartman Collection" group-title="Pluto TV",South Park: Cartman Collection
 https://jmp2.uk/plu-646b14747cb4b1000875724d.m3u8
 
-#EXTINF:-1 tvg-id="4a2d3bd8-7101-4ef1-bae6-3b3109a50834" tvg-name="South Park: Kenny Collection" group-title="Pluto TV",South Park: Kenny Collection
+#EXTINF:-1 tvg-id="73cf9bbd-851b-4861-bfcb-b6e13afd01b7" tvg-name="South Park: Kenny Collection" group-title="Pluto TV",South Park: Kenny Collection
 https://jmp2.uk/plu-646b1404ee6a2f00082b5d66.m3u8
 
-#EXTINF:-1 tvg-id="1b194133-be25-4d36-8784-855247362a7a" tvg-name="South Park: Kyle Collection" group-title="Pluto TV",South Park: Kyle Collection
+#EXTINF:-1 tvg-id="f1c712fd-fb1c-40e4-92c7-6076cea2b791" tvg-name="South Park: Kyle Collection" group-title="Pluto TV",South Park: Kyle Collection
 https://jmp2.uk/plu-646b14d0e1979c0008915a09.m3u8
 
 #EXTINF:-1 tvg-id="SouthParkOriginalVersion.de@DACH" tvg-name="South Park: Original Version" group-title="Pluto TV",South Park: Original Version
 https://jmp2.uk/plu-646b150a15939400089e2702.m3u8
 
-#EXTINF:-1 tvg-id="a85df6fc-c164-4b05-8a47-3b7eb460f95e" tvg-name="South Park: Stan Collection" group-title="Pluto TV",South Park: Stan Collection
+#EXTINF:-1 tvg-id="9be8541f-fef3-43d4-b4ef-bdb5bdf136e4" tvg-name="South Park: Stan Collection" group-title="Pluto TV",South Park: Stan Collection
 https://jmp2.uk/plu-646b1438e94c3800082a8cff.m3u8
 
 #EXTINF:-1 tvg-id="SpaceLivepoweredbysen.uk@SD" tvg-name="Space Live (720p)" group-title="Pluto TV",Space Live (720p)
@@ -430,34 +430,34 @@ https://jmp2.uk/plu-69a554497ed3b3fff0b9ca80.m3u8
 #EXTINF:-1 tvg-id="CuriosityChannel.de@SD" tvg-name="SPIEGEL TV (720p)" group-title="Pluto TV",SPIEGEL TV (720p)
 https://jmp2.uk/plu-6576c20fb3801200084786c9.m3u8
 
-#EXTINF:-1 tvg-id="73ce59b8-e0ac-405e-bd34-0ae8a032c139" tvg-name="SPIEGEL TV Konflikte" group-title="Pluto TV",SPIEGEL TV Konflikte
+#EXTINF:-1 tvg-id="36c017b6-5eb3-4d18-aa1f-eaeaa720bc49" tvg-name="SPIEGEL TV Konflikte" group-title="Pluto TV",SPIEGEL TV Konflikte
 https://jmp2.uk/plu-65b9268fc798e800085add89.m3u8
 
 #EXTINF:-1 tvg-id="SpongeBobSchwammkopf.de@DACH" tvg-name="SpongeBob Schwammkopf (720p)" group-title="Pluto TV",SpongeBob Schwammkopf (720p)
 https://jmp2.uk/plu-5d00e8adaab96b5635b2a005.m3u8
 
-#EXTINF:-1 tvg-id="5e98ede8-e33f-4621-8ea9-5c0b86ac9bf9" tvg-name="Stand-up Comedy (720p)" group-title="Pluto TV",Stand-up Comedy (720p)
+#EXTINF:-1 tvg-id="a66bef30-cbfb-497c-92db-a6857aa0edbe" tvg-name="Stand-up Comedy (720p)" group-title="Pluto TV",Stand-up Comedy (720p)
 https://jmp2.uk/plu-663e09b341af640008c1b68c.m3u8
 
-#EXTINF:-1 tvg-id="c027c72e-3125-4e1f-a4e5-05da5f659430" tvg-name="Star Trek: The Next Generation" group-title="Pluto TV",Star Trek: The Next Generation
+#EXTINF:-1 tvg-id="e8a307dc-0259-4e40-aca8-de9943cbfd92" tvg-name="Star Trek: The Next Generation" group-title="Pluto TV",Star Trek: The Next Generation
 https://jmp2.uk/plu-69776ce979545c21a1220bff.m3u8
 
 #EXTINF:-1 tvg-id="StarTrekTheOriginalSeries.de@DACH" tvg-name="Star Trek: The Original Series" group-title="Pluto TV",Star Trek: The Original Series
 https://jmp2.uk/plu-69776b58036e883f39e5ab8a.m3u8
 
-#EXTINF:-1 tvg-id="521fb4fc-810c-4dc5-a5ec-22193059e954" tvg-name="Stromberg" group-title="Pluto TV",Stromberg
+#EXTINF:-1 tvg-id="b8bb213e-43a1-4a23-8125-4472aca69394" tvg-name="Stromberg" group-title="Pluto TV",Stromberg
 https://jmp2.uk/plu-686cff3224918d4300fa542b.m3u8
 
-#EXTINF:-1 tvg-id="49c091c2-a4dd-43f9-a0f5-cae7fa2a887a" tvg-name="Swamp People" group-title="Pluto TV",Swamp People
+#EXTINF:-1 tvg-id="1b1421de-a107-4caa-88dc-43e819005567" tvg-name="Swamp People" group-title="Pluto TV",Swamp People
 https://jmp2.uk/plu-691491c6bb69fb3258c3524a.m3u8
 
 #EXTINF:-1 tvg-id="TakeshisCastle.de@DACH" tvg-name="Takeshi's Castle" group-title="Pluto TV",Takeshi's Castle
 https://jmp2.uk/plu-6054a9f4bc8a5f000771504c.m3u8
 
-#EXTINF:-1 tvg-id="163334dc-cf62-495f-8e2d-54a13d584c28" tvg-name="Täterjagd" group-title="Pluto TV",Täterjagd
+#EXTINF:-1 tvg-id="9fa58b2f-7087-457c-9b2d-915ebbf52dd4" tvg-name="Täterjagd" group-title="Pluto TV",Täterjagd
 https://jmp2.uk/plu-642abea1283aa4000805bb5b.m3u8
 
-#EXTINF:-1 tvg-id="d5e6f811-8908-48d4-bf51-bedada1be33c" tvg-name="Telenovela ZDF" group-title="Pluto TV",Telenovela ZDF
+#EXTINF:-1 tvg-id="4a9b5110-8221-482b-be36-ce1b7c407a59" tvg-name="Telenovela ZDF" group-title="Pluto TV",Telenovela ZDF
 https://jmp2.uk/plu-5cb5d043a461406ffe3fb2de.m3u8
 
 #EXTINF:-1 tvg-id="TennisChannel.us@SD" tvg-name="Tennis Channel" group-title="Pluto TV",Tennis Channel
@@ -469,37 +469,37 @@ https://jmp2.uk/plu-65b923f90cb1a100088a03ab.m3u8
 #EXTINF:-1 tvg-id="TheLWordWennFrauenlieben.de@DACH" tvg-name="The L Word – Wenn Frauen lieben" group-title="Pluto TV",The L Word – Wenn Frauen lieben
 https://jmp2.uk/plu-68d2759a59fd82da3226492d.m3u8
 
-#EXTINF:-1 tvg-id="83577fe3-acfa-41bf-a712-d7dace385743" tvg-name="The Librarians" group-title="Pluto TV",The Librarians
+#EXTINF:-1 tvg-id="cace3867-812b-45bb-915e-7d15812dd9b4" tvg-name="The Librarians" group-title="Pluto TV",The Librarians
 https://jmp2.uk/plu-6989b64839dd847194cadcd7.m3u8
 
-#EXTINF:-1 tvg-id="92b10621-88eb-4a33-89b6-6afbb699f933" tvg-name="The Outer Limits" group-title="Pluto TV",The Outer Limits
+#EXTINF:-1 tvg-id="ea7acf58-bd4c-4d43-b260-27c17be84f34" tvg-name="The Outer Limits" group-title="Pluto TV",The Outer Limits
 https://jmp2.uk/plu-68ad90673efb41cd97c95825.m3u8
 
-#EXTINF:-1 tvg-id="62601dd4-e431-40de-854d-a4f4ffca9657" tvg-name="The Real Housewives (720p)" group-title="Pluto TV",The Real Housewives (720p)
+#EXTINF:-1 tvg-id="a453d8de-d1cb-434b-8e2f-1d2ec49c735f" tvg-name="The Real Housewives (720p)" group-title="Pluto TV",The Real Housewives (720p)
 https://jmp2.uk/plu-677fb0231da79bfe4fb0bf4e.m3u8
 
 #EXTINF:-1 tvg-id="TopGear.uk@SD" tvg-name="Top Gear" group-title="Pluto TV",Top Gear
 https://jmp2.uk/plu-64c109735dc1660008a4a2dc.m3u8
 
-#EXTINF:-1 tvg-id="a6fc877d-a6b0-4742-94c4-6f962529661e" tvg-name="Totally Turtles (720p)" group-title="Pluto TV",Totally Turtles (720p)
+#EXTINF:-1 tvg-id="7e7417b2-4134-4170-85bd-9f2e0a77d26b" tvg-name="Totally Turtles (720p)" group-title="Pluto TV",Totally Turtles (720p)
 https://jmp2.uk/plu-5d6792bd6be2998ad0ccce30.m3u8
 
-#EXTINF:-1 tvg-id="7c4055e5-aad4-44c0-abab-699c2a98b5b7" tvg-name="Unentdeckt – Mörder unter uns (720p)" group-title="Pluto TV",Unentdeckt – Mörder unter uns (720p)
+#EXTINF:-1 tvg-id="e15a0082-6787-4db4-9433-2ca341bc975d" tvg-name="Unentdeckt – Mörder unter uns (720p)" group-title="Pluto TV",Unentdeckt – Mörder unter uns (720p)
 https://jmp2.uk/plu-650adc3198020f000862eed4.m3u8
 
-#EXTINF:-1 tvg-id="c80b536f-0e9a-42f1-bad4-ad175d38ed81" tvg-name="Vier Frauen und ein Todesfall" group-title="Pluto TV",Vier Frauen und ein Todesfall
+#EXTINF:-1 tvg-id="8f7d8ea4-8e8c-4676-b70d-e88c5e4fa1e8" tvg-name="Vier Frauen und ein Todesfall" group-title="Pluto TV",Vier Frauen und ein Todesfall
 https://jmp2.uk/plu-69b0160da9b840a456a11b4a.m3u8
 
-#EXTINF:-1 tvg-id="bb18a91c-4483-46f0-a292-3db874255de0" tvg-name="Wicked Tuna" group-title="Pluto TV",Wicked Tuna
+#EXTINF:-1 tvg-id="18d51ca2-1ed6-44b7-84ac-dada33b376c1" tvg-name="Wicked Tuna" group-title="Pluto TV",Wicked Tuna
 https://jmp2.uk/plu-65253d66c52b3600083d8dd2.m3u8
 
-#EXTINF:-1 tvg-id="7b92c3d8-965a-432f-9fe8-f19f2cfb0e0f" tvg-name="Will&Grace (720p)" group-title="Pluto TV",Will&Grace (720p)
+#EXTINF:-1 tvg-id="25cc5b1a-495b-4ed2-8061-e8e042ccdf6a" tvg-name="Will&Grace (720p)" group-title="Pluto TV",Will&Grace (720p)
 https://jmp2.uk/plu-697a0577f9c3aa5a215a4ef8.m3u8
 
 #EXTINF:-1 tvg-id="WorldPokerTour.us@Germany" tvg-name="World Poker Tour" group-title="Pluto TV",World Poker Tour
 https://jmp2.uk/plu-5ad9b7aae738977e2c312132.m3u8
 
-#EXTINF:-1 tvg-id="40d026d8-554b-4b2e-a919-0a2a1182c397" tvg-name="X-Factor: Das Unfassbare" group-title="Pluto TV",X-Factor: Das Unfassbare
+#EXTINF:-1 tvg-id="6f040bd1-4e98-4af6-a84a-abbbd936e000" tvg-name="X-Factor: Das Unfassbare" group-title="Pluto TV",X-Factor: Das Unfassbare
 https://jmp2.uk/plu-642d7e029189ce0008958af5.m3u8
 
 #EXTINF:-1 tvg-id="YuGiOh.us@SD" tvg-name="Yu-Gi-Oh!" group-title="Pluto TV",Yu-Gi-Oh!
